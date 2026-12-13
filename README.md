@@ -47,7 +47,7 @@ I'm a Full-Stack Developer from **Kerala, India**, passionate about building pra
 - 💻 Developing modern applications using **React, TypeScript, Node.js, and Express**.
 - 🚀 Shipping full-stack products end-to-end — from idea and architecture to deployment.
 - 🏗️ Focused on **backend architecture, scalable APIs, and real-time systems**.
-- 🤖 Exploring **AI, OCR, and intelligent document processing**.
+- 🤖 Exploring **AI Engineering, LLMs, RAG, AI Agents and Agentic Workflows**.
 - 🌱 Continuously learning and refining my engineering craft.
 - 🤝 Open to **Full-Stack** and **Frontend Developer** opportunities.
 
@@ -61,37 +61,57 @@ I'm a Full-Stack Developer from **Kerala, India**, passionate about building pra
   <tr>
     <td width="50%" valign="top">
       <h4>🎨 Frontend Development</h4>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind,html,css&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind,html,css&theme=light" />
-        <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind,html,css&theme=dark" alt="Frontend Skills" />
-      </picture>
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind&theme=light" />
+          <img height="38" src="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind&theme=dark" alt="Frontend Skills" />
+        </picture>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h4>⚙️ Backend Development</h4>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs,redis&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs,redis&theme=light" />
-        <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,redis&theme=dark" alt="Backend Skills" />
-      </picture>
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=light" />
+          <img height="38" src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" alt="Backend Skills" />
+        </picture>
+      </p>
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/REST_APIs-1E293B?style=flat-square" />
+          <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/REST_APIs-E2E8F0?style=flat-square" />
+          <img src="https://img.shields.io/badge/REST_APIs-1E293B?style=flat-square" alt="REST APIs" />
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Socket.IO-1E293B?style=flat-square&logo=socketdotio&logoColor=white" />
+          <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Socket.IO-E2E8F0?style=flat-square&logo=socketdotio&logoColor=010101" />
+          <img src="https://img.shields.io/badge/Socket.IO-1E293B?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+        </picture>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🗄️ Databases &amp; ORMs</h4>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma&theme=light" />
-        <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma&theme=dark" alt="Database &amp; ORM Skills" />
-      </picture>
+      <h4>🗄️ Database &amp; ORM</h4>
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,redis,prisma&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,redis,prisma&theme=light" />
+          <img height="38" src="https://skillicons.dev/icons?i=mongodb,postgres,redis,prisma&theme=dark" alt="Database &amp; ORM Skills" />
+        </picture>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🧰 Tools &amp; Infrastructure</h4>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,linux&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,linux&theme=light" />
-        <img src="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,linux&theme=dark" alt="Tools &amp; Infrastructure" />
-      </picture>
+      <h4>🧰 Tools &amp; DevOps</h4>
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,aws,postman&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,aws,postman&theme=light" />
+          <img height="38" src="https://skillicons.dev/icons?i=git,github,docker,aws,postman&theme=dark" alt="Tools &amp; DevOps" />
+        </picture>
+      </p>
     </td>
   </tr>
 </table>
@@ -218,7 +238,7 @@ I'm always open to connecting with fellow developers, collaborating on impactful
   <img src="https://img.shields.io/badge/LinkedIn-Mohammed_Shamshad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:mhdshamshad100@gmail.com">
-  <img src="https://img.shields.io/badge/Email-mhdshamshad100%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <br /><br />
