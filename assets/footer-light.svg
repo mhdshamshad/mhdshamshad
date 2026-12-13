@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 96" width="100%" fill="none">
+  <defs>
+    <linearGradient id="wave-1-l" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="wave-2-l" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.12"/>
+    </linearGradient>
+    <clipPath id="footer-clip-l">
+      <rect x="0" y="0" width="850" height="96" rx="12"/>
+    </clipPath>
+    <style>
+      @keyframes waveShift1 {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-850px); }
+      }
+      @keyframes waveShift2 {
+        0% { transform: translateX(-850px); }
+        100% { transform: translateX(0px); }
+      }
+      .w1 { animation: waveShift1 12s linear infinite; }
+      .w2 { animation: waveShift2 16s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footer-clip-l)">
+    <g class="w2">
+      <path d="M0 44 Q 212.5 16, 425 44 T 850 44 T 1275 44 T 1700 44 L 1700 96 L 0 96 Z" fill="url(#wave-2-l)"/>
+    </g>
+    <g class="w1">
+      <path d="M0 54 Q 212.5 82, 425 54 T 850 54 T 1275 54 T 1700 54 L 1700 96 L 0 96 Z" fill="url(#wave-1-l)"/>
+    </g>
+    <text x="425" y="72" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" letter-spacing="0.4" fill="#334155">Thanks for visiting my profile  ·  Let's build something impactful ⭐</text>
+  </g>
+</svg>
