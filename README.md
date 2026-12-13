@@ -63,9 +63,9 @@ I'm a Full-Stack Developer from **Kerala, India**, passionate about building pra
       <h4>🎨 Frontend Development</h4>
       <p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind&theme=light" />
-          <img height="38" src="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind&theme=dark" alt="Frontend Skills" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Cnextjs%2Credux%2Ctailwind&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Cnextjs%2Credux%2Ctailwind&theme=light" />
+          <img height="38" src="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Cnextjs%2Credux%2Ctailwind&theme=dark" alt="Frontend Skills" />
         </picture>
       </p>
     </td>
@@ -73,9 +73,9 @@ I'm a Full-Stack Developer from **Kerala, India**, passionate about building pra
       <h4>⚙️ Backend Development</h4>
       <p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=light" />
-          <img height="38" src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" alt="Backend Skills" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cnestjs&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cnestjs&theme=light" />
+          <img height="38" src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cnestjs&theme=dark" alt="Backend Skills" />
         </picture>
       </p>
       <p>
@@ -97,9 +97,16 @@ I'm a Full-Stack Developer from **Kerala, India**, passionate about building pra
       <h4>🗄️ Database &amp; ORM</h4>
       <p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,redis,prisma&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,redis,prisma&theme=light" />
-          <img height="38" src="https://skillicons.dev/icons?i=mongodb,postgres,redis,prisma&theme=dark" alt="Database &amp; ORM Skills" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb%2Cpostgres%2Credis%2Cprisma&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb%2Cpostgres%2Credis%2Cprisma&theme=light" />
+          <img height="38" src="https://skillicons.dev/icons?i=mongodb%2Cpostgres%2Credis%2Cprisma&theme=dark" alt="Database &amp; ORM Skills" />
+        </picture>
+      </p>
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQL-1E293B?style=flat-square" />
+          <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/SQL-E2E8F0?style=flat-square" />
+          <img src="https://img.shields.io/badge/SQL-1E293B?style=flat-square" alt="SQL" />
         </picture>
       </p>
     </td>
@@ -107,9 +114,9 @@ I'm a Full-Stack Developer from **Kerala, India**, passionate about building pra
       <h4>🧰 Tools &amp; DevOps</h4>
       <p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,aws,postman&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,aws,postman&theme=light" />
-          <img height="38" src="https://skillicons.dev/icons?i=git,github,docker,aws,postman&theme=dark" alt="Tools &amp; DevOps" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Caws%2Cpostman&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Caws%2Cpostman&theme=light" />
+          <img height="38" src="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Caws%2Cpostman&theme=dark" alt="Tools &amp; DevOps" />
         </picture>
       </p>
     </td>
